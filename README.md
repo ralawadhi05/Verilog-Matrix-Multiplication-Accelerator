@@ -146,4 +146,4 @@ The architecture uses fixed-size unsigned matrices and 16-bit modular arithmetic
 
 Rouda Alawadhi — Computer Engineering, American University of Sharjah.
 
-Independently implemented academic laboratory project. Public redistribution is subject to university requirements.
+Independently implemented academic laboratory project. 
