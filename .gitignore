@@ -1,0 +1,20 @@
+# FPGA build outputs
+db/
+incremental_db/
+output_files/
+*.sof
+*.pof
+*.rpt
+*.qws
+
+# Simulation outputs
+work/
+*.wlf
+transcript
+*.vcd
+*.vvp
+matrix_sim
+
+# Local files
+.DS_Store
+__MACOSX/
