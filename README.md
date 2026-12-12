@@ -2,7 +2,7 @@
 
 **Verilog HDL | RTL Architecture | Digital Arithmetic | Hardware Verification**
 
-An instruction-driven 4 × 4 matrix multiplication engine developed for Advanced Digital Systems (COE424L) at the American University of Sharjah. The design integrates a dedicated finite-state controller, multiply-accumulate datapath, instruction decoder and shared memory into a modular hardware system.
+An independently developed instruction-driven 4 × 4 matrix multiplication engine developed for Advanced Digital Systems (COE424L) at the American University of Sharjah. The design integrates a dedicated finite-state controller, multiply-accumulate datapath, instruction decoder and shared memory into a modular hardware system.
 
 ## Individual contribution
 
@@ -136,7 +136,7 @@ With Questa, compile the five Verilog source files, select `tb_matrix_mult_top` 
 
 ## Design considerations
 
-The architecture uses fixed-size unsigned matrices and 16-bit modular arithmetic. Matrix base addresses must fit the memory and keep the output separate from the inputs. The supplied testbench checks the identity-matrix reference case; broader arithmetic, address-boundary and timing verification are separate engineering tasks. No new simulation or synthesis benchmark is claimed here.
+The architecture uses fixed-size unsigned matrices and 16-bit modular arithmetic. Matrix base addresses must fit the memory and keep the output separate from the inputs. The included self-checking identity-matrix testbench provides a reproducible functional reference. Additional verification cases would include non-identity matrices, arithmetic overflow and address boundaries; synthesis performance is not characterized here.
 
 ## Skills demonstrated
 
